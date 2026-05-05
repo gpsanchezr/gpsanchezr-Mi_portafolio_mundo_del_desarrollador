@@ -1,8 +1,5 @@
 # Mi_portafolio_mundo_del_desarrollador
 Mundo del desarrollador es un portafolio estilo juego interactivo donde vemos los lenguajes de programacion como personajes del juego
->>>>>>> 044eff3a39dd2bd5258fe6ab2a2513bd3b7f5678
-=======
-# Portafolio Giseella Sánchez - Mi Portafolio Mundo del Desarrollador
 
 Un portafolio web interactivo y moderno creado con Next.js y Tailwind CSS.
 
