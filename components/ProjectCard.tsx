@@ -1,7 +1,6 @@
 'use client';
 
-import { useEffect } from 'react';
-import { gsap } from 'gsap';
+import { ArrowUpRight } from 'lucide-react';
 
 interface ProjectCardProps {
     title: string;
@@ -10,26 +9,18 @@ interface ProjectCardProps {
 }
 
 export default function ProjectCard({ title, description, emoji }: ProjectCardProps) {
-    useEffect(() => {
-        gsap.fromTo('.project-card',
-            { opacity: 0, y: 50 },
-            { opacity: 1, y: 0, duration: 1, ease: 'power3.out', stagger: 0.1 }
-        );
-    }, []);
-
-
     return (
-        <div className="group bg-gray-900/50 backdrop-blur-xl p-8 rounded-3xl border border-white/10 hover:border-accent hover:neon-glow transition-all duration-500 hover:scale-105 hover:-translate-y-4 cursor-pointer relative overflow-hidden">
-            <div className="h-48 bg-gradient-to-br from-accent to-accent-secondary rounded-2xl mb-6 flex items-center justify-center group-hover:scale-110 transition-transform duration-500">
-                <span className="text-5xl">{emoji}</span>
+        <article className="group relative min-h-72 overflow-hidden rounded-[1.25rem] border border-white/15 bg-slate-950/55 p-5 shadow-2xl shadow-black/25 backdrop-blur-2xl transition duration-300 hover:-translate-y-2 hover:border-emerald-200/80 hover:bg-slate-950/70">
+            <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-emerald-300 via-amber-200 to-sky-300" />
+            <div className="mb-10 flex items-center justify-between">
+                <span className="rounded-full bg-white px-3 py-1 text-xs font-black uppercase tracking-[0.18em] text-slate-950">
+                    {emoji}
+                </span>
+                <ArrowUpRight className="h-5 w-5 text-white/60 transition group-hover:translate-x-1 group-hover:-translate-y-1 group-hover:text-emerald-200" />
             </div>
-            <h3 className="text-2xl font-bold mb-4 text-accent group-hover:text-white transition-colors">
-                {title}
-            </h3>
-            <p className="text-gray-400 leading-relaxed group-hover:text-gray-300 transition-colors">
-                {description}
-            </p>
-            <div className="absolute inset-0 bg-gradient-to-t from-accent/5 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-        </div>
+            <h3 className="text-2xl font-black leading-tight text-white">{title}</h3>
+            <p className="mt-4 text-sm leading-7 text-slate-300">{description}</p>
+            <div className="absolute bottom-5 left-5 right-5 h-16 rounded-full bg-emerald-300/10 blur-2xl transition group-hover:bg-amber-200/20" />
+        </article>
     );
 }
