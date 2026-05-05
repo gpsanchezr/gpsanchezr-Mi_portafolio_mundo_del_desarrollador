@@ -1,36 +1,106 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portafolio Giseella Sánchez
 
-## Getting Started
+Un portafolio web interactivo y moderno creado con Next.js y Tailwind CSS, inspirado en experiencias gamificadas tipo Bruno Simon.
 
-First, run the development server:
+## 🚀 Características
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Experiencia 2.5D**: Bicicleta que se mueve horizontalmente con el scroll del usuario
+- **Diseño Responsivo**: Optimizado para móvil y escritorio
+- **Animaciones Suaves**: Transiciones fluidas basadas en scroll
+- **Tema Oscuro Elegante**: Gradiente sutil con acentos en verde y dorado
+- **Código Modular**: Estructura limpia y mantenible
+
+## 🛠️ Tecnologías Utilizadas
+
+- **Next.js 16** (App Router)
+- **Tailwind CSS 4**
+- **TypeScript**
+- **React 19**
+
+## 📁 Estructura del Proyecto
+
+```
+portafolio-cicla/
+├── app/
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── components/
+│   └── Bicycle.tsx
+├── public/
+│   └── bicycle.png (agregar imagen)
+└── package.json
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Cómo Ejecutar
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Instalar dependencias:**
+   ```bash
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Ejecutar servidor de desarrollo:**
+   ```bash
+   npm run dev
+   ```
 
-## Learn More
+3. **Abrir en navegador:**
+   Visita [http://localhost:3000](http://localhost:3000)
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 Personalización
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Agregar Imagen de la Bicicleta
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Coloca tu imagen PNG de la chica en bicicleta en `public/bicycle.png`
+2. Asegúrate de que tenga fondo transparente
+3. En `components/Bicycle.tsx`, reemplaza el placeholder con:
 
-## Deploy on Vercel
+```tsx
+<img
+  src="/bicycle.png"
+  alt="Chica en bicicleta"
+  className="w-32 h-32"
+/>
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Colores y Tema
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Los colores principales se definen en `app/globals.css`:
+- `--accent`: Verde esmeralda (#10b981)
+- `--accent-secondary`: Ámbar (#fbbf24)
+
+### Contenido
+
+Edita la información en `app/page.tsx`:
+- Nombre y rol en la sección Hero
+- Descripción en "Sobre mí"
+- Servicios, proyectos y contacto
+
+## 📱 Secciones
+
+1. **Hero**: Presentación con nombre y botón de inicio
+2. **Sobre mí**: Descripción profesional
+3. **Servicios**: Desarrollo Web, UI/UX, Bases de Datos
+4. **Proyectos**: Tarjetas de proyectos destacados
+5. **Contacto**: Email, GitHub, LinkedIn
+
+## 🎮 Interactividad
+
+La bicicleta se mueve suavemente hacia la derecha mientras el usuario hace scroll, creando una sensación de recorrido por el portafolio.
+
+## 🚀 Despliegue
+
+Para desplegar en Vercel:
+
+```bash
+npm run build
+```
+
+Luego conecta tu repositorio a Vercel para despliegue automático.
+
+## 📝 Notas
+
+- El diseño es completamente original
+- Optimizado para rendimiento
+- Código limpio y documentado
+- Responsive en todos los dispositivos
