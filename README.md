@@ -1,6 +1,6 @@
 # Portafolio Giseella Sánchez
 
-Un portafolio web interactivo y moderno creado con Next.js y Tailwind CSS, inspirado en experiencias gamificadas tipo Bruno Simon.
+Un portafolio web interactivo y moderno creado con Next.js y Tailwind CSS, con experiencias gamificadas originales.
 
 ## 🚀 Características
 
