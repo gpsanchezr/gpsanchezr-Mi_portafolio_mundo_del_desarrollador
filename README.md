@@ -1,114 +1,89 @@
-# Mi_portafolio_mundo_del_desarrollador
-Mundo del desarrollador es un portafolio estilo juego interactivo donde vemos los lenguajes de programacion como personajes del juego
->>>>>>> 044eff3a39dd2bd5258fe6ab2a2513bd3b7f5678
-=======
-# Portafolio Giseella Sánchez - Mi Portafolio Mundo del Desarrollador
+# Mi Portafolio Mundo del Desarrollador
 
-Un portafolio web interactivo y moderno creado con Next.js y Tailwind CSS.
+Portafolio web interactivo de Giseella Sanchez inspirado en una experiencia tipo juego. La idea es recorrer un mundo visual donde las habilidades, proyectos y formas de contacto aparecen como estaciones dentro de una escena 3D.
 
-## 🚀 Características
+## Caracteristicas
 
-- **Experiencia 2.5D**: Bicicleta que se mueve horizontalmente con el scroll del usuario
-- **Diseño Responsivo**: Optimizado para móvil y escritorio
-- **Animaciones Suaves**: Transiciones fluidas basadas en scroll
-- **Tema Oscuro Elegante**: Gradiente sutil con acentos en verde y dorado
-- **Código Modular**: Estructura limpia y mantenible
+- Experiencia 3D con React Three Fiber y Three.js.
+- Bicicleta integrada en una escena con carretera, señales y bloques de ciudad.
+- Movimiento visual conectado al scroll y al puntero del usuario.
+- Secciones para inicio, sobre mi, ruta de servicios, proyectos y contacto.
+- Interfaz responsiva con Next.js y Tailwind CSS.
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologias
 
-- **Next.js 16** (App Router)
-- **Tailwind CSS 4**
-- **TypeScript**
-- **React 19**
+- Next.js 14
+- React 18
+- TypeScript
+- Tailwind CSS 4
+- Three.js
+- React Three Fiber
+- Drei
+- GSAP
+- Lucide React
 
-## 📁 Estructura del Proyecto
+## Estructura
 
-```
+```text
 portafolio-cicla/
 ├── app/
 │   ├── globals.css
+│   ├── HeroBackground.tsx
 │   ├── layout.tsx
 │   └── page.tsx
 ├── components/
-│   └── Bicycle.tsx
+│   ├── Bicycle.tsx
+│   ├── HeroCanvas.tsx
+│   ├── Navbar.tsx
+│   ├── ProjectCard.tsx
+│   └── providers.tsx
 ├── public/
-│   └── bicycle.png (agregar imagen)
+│   └── avatar_cicla.png
 └── package.json
 ```
 
-## 🚀 Cómo Ejecutar
+## Como Ejecutar
 
-1. **Instalar dependencias:**
-   ```bash
-   npm install
-   ```
+Instala las dependencias:
 
-2. **Ejecutar servidor de desarrollo:**
-   ```bash
-   npm run dev
-   ```
-
-3. **Abrir en navegador:**
-   Visita [http://localhost:3000](http://localhost:3000)
-
-## 🎨 Personalización
-
-### Agregar Imagen de la Bicicleta
-
-1. Coloca tu imagen PNG de la chica en bicicleta en `public/bicycle.png`
-2. Asegúrate de que tenga fondo transparente
-3. En `components/Bicycle.tsx`, reemplaza el placeholder con:
-
-```tsx
-<img
-  src="/bicycle.png"
-  alt="Chica en bicicleta"
-  className="w-32 h-32"
-/>
+```bash
+npm install
 ```
 
-### Colores y Tema
+Ejecuta el servidor de desarrollo:
 
-Los colores principales se definen en `app/globals.css`:
-- `--accent`: Verde esmeralda (#10b981)
-- `--accent-secondary`: Ámbar (#fbbf24)
+```bash
+npm run dev
+```
 
-### Contenido
+Abre el proyecto en:
 
-Edita la información en `app/page.tsx`:
-- Nombre y rol en la sección Hero
-- Descripción en "Sobre mí"
-- Servicios, proyectos y contacto
+```text
+http://localhost:3000
+```
 
-## 📱 Secciones
+## Secciones
 
-1. **Hero**: Presentación con nombre y botón de inicio
-2. **Sobre mí**: Descripción profesional
-3. **Servicios**: Desarrollo Web, UI/UX, Bases de Datos
-4. **Proyectos**: Tarjetas de proyectos destacados
-5. **Contacto**: Email, GitHub, LinkedIn
+- Inicio: presentacion principal con escena 3D.
+- Sobre mi: descripcion de perfil y enfoque.
+- Ruta: servicios y habilidades principales.
+- Proyectos: tarjetas de trabajos destacados.
+- Contacto: enlaces a email, GitHub y LinkedIn.
 
-## 🎮 Interactividad
+## Proximos Pasos
 
-La bicicleta se mueve suavemente hacia la derecha mientras el usuario hace scroll, creando una sensación de recorrido por el portafolio.
+- Agregar control con teclado para que la bicicleta se maneje como juego.
+- Crear zonas 3D mas completas para habilidades, proyectos y contacto.
+- Reemplazar proyectos de ejemplo por proyectos reales.
+- Agregar interacciones al acercarse a objetos del mundo.
+- Mejorar modelos 3D, materiales, sombras y animaciones.
 
-## 🚀 Despliegue
+## Despliegue
 
-Para desplegar en Vercel:
+Para generar una version de produccion:
 
 ```bash
 npm run build
 ```
 
-Luego conecta tu repositorio a Vercel para despliegue automático.
-
-## 📝 Notas
-
-- El diseño es completamente original
-- Optimizado para rendimiento
-- Código limpio y documentado
-- Responsive en todos los dispositivos
-=======
-# Mi_portafolio_mundo_del_desarrollador
-Mundo del desarrollador es un portafolio estilo juego interactivo donde vemos los lenguajes de programacion como personajes del juego
->>>>>>> 044eff3a39dd2bd5258fe6ab2a2513bd3b7f5678
+Luego conecta el repositorio con Vercel para despliegue automatico.
