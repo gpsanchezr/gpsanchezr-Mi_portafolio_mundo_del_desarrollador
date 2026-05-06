@@ -109,3 +109,25 @@ Luego conecta tu repositorio a Vercel para despliegue automático.
 # Mi_portafolio_mundo_del_desarrollador
 Mundo del desarrollador es un portafolio estilo juego interactivo donde vemos los lenguajes de programacion como personajes del juego
 
+1. Extensiones Esenciales en Visual Studio Code
+Abre la pestaña de extensiones (los cuadritos en la barra izquierda) y busca estas:
+
+Tailwind CSS IntelliSense: Vital para que te autocomplete las clases de diseño y te muestre los colores que estás usando en tus paneles de cristal (glass-panel).
+
+Prettier - Code formatter: Te va a ordenar automáticamente el código de React Three Fiber para que no te pierdas entre tantas etiquetas <mesh> y <group>.
+
+ESLint: Te avisará si te falta algún import o si hay algún error de sintaxis en tus componentes antes de que rompas el navegador.
+
+GLTF Tools (opcional pero recomendada): Cuando empieces a descargar los modelos 3D de la bicicleta, la serpiente o el elefante (que suelen venir en formato .glb o .gltf), esta extensión te permite previsualizarlos directamente dentro de VS Code sin abrir programas externos.
+
+2. Dependencias del Proyecto (Por Terminal)
+El prompt que le vas a dar a Claude es excelente, pero para que esos paneles que programaste funcionen, asegúrate de que cuando Claude te dé el comando de instalación (npm install ...), incluya todas estas librerías que estás usando:
+
+three, @react-three/fiber, @react-three/drei (El motor gráfico).
+
+@react-three/rapier (Para la gravedad y que tu bicicleta no atraviese el piso).
+
+framer-motion (Imprescindible, porque todos tus paneles de UI lo usan).
+
+zustand (Para conectar el mundo 3D con tus paneles de interfaz).
+
